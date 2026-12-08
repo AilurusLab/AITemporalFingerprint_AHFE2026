@@ -2,7 +2,7 @@
 
 Created by <a href="https://edavalosanaya.github.io" target="_blank">Eduardo Davalos</a> and <a href="https://scholar.google.com/citations?user=_E0SGAkAAAAJ&hl=en" target="_blank">Yike Zhang</a> from <a href="https://ailuruslab.github.io" target="_blank">Trinity University</a> and <a href="https://knotlab.github.io/KnotLab/" target="_blank">St. Mary's University</a>
 
-### [Paper](https://arxiv.org/abs/2609.17883) | [Video](https://youtu.be/ewHm234OpqY)
+### [Website](https://ailuruslab.github.io/AITemporalFingerprint_AHFE2026/) | [Paper](https://doi.org/10.54941/ahfe1008353) | [arXiv](https://arxiv.org/abs/2609.17883) | [Video](https://youtu.be/ewHm234OpqY)
 
 <p></p>
 
@@ -71,6 +71,7 @@ Run the scripts from the repository root with `uv run python scripts/<name>.py`.
 ```text
 ├── results/         # Derived feature tables and paper figures
 ├── scripts/         # Feature extraction, analyses, and figures
+├── website/         # Project page (React + Vite), deployed to GitHub Pages
 └── pyproject.toml   # Python dependencies (uv)
 ```
 
