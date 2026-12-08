@@ -3,7 +3,7 @@
 /literature
 
 # datasets (download separately; see README)
-data/
+/data/
 
 # python
 .venv/
